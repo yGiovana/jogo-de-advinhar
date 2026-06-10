@@ -1,0 +1,1 @@
+palavras = ['Loops', 'Python', 'Programacao', 'Condicionais', 'Strings', 'Listas', 'Operadores', 'Bibliotecas']
